@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 739,
- "generated_at": "2026-11-29T12:16:29Z",
+ "count": 743,
+ "generated_at": "2026-11-29T13:16:27Z",
  "hosts": [
   {
    "brand": "Kraken",
@@ -60,6 +60,36 @@
    "hosting_platform": "Other",
    "last_checked": "2026-11-29 04:49:08",
    "last_seen": "2026-11-29 04:49:08",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "young_domain",
+   "evidence_url": "https://907432-ledger.com/",
+   "first_seen": "2026-11-28 00:22:05",
+   "host": "907432-ledger.com",
+   "hosting_platform": "Other",
+   "last_checked": "2026-11-29 04:47:56",
+   "last_seen": "2026-11-29 04:47:56",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Coinbase",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "young_domain",
+   "evidence_url": "https://988423coinbase.com/",
+   "first_seen": "2026-11-12 00:38:05",
+   "host": "988423coinbase.com",
+   "hosting_platform": "Other",
+   "last_checked": "2026-11-29 12:32:14",
+   "last_seen": "2026-11-29 12:32:14",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -508,8 +538,8 @@
    "first_seen": "2026-09-06 11:15:24",
    "host": "binance-co.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-11-29 12:10:10",
-   "last_seen": "2026-11-29 12:10:10",
+   "last_checked": "2026-11-29 13:10:10",
+   "last_seen": "2026-11-29 13:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1153,8 +1183,8 @@
    "first_seen": "2026-10-09 18:10:04",
    "host": "data-hoalac-member.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-11-28 18:30:44",
-   "last_seen": "2026-11-28 18:30:44",
+   "last_checked": "2026-11-29 12:30:47",
+   "last_seen": "2026-11-29 12:30:47",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -1768,8 +1798,8 @@
    "first_seen": "2026-11-23 14:21:31",
    "host": "edger.live",
    "hosting_platform": null,
-   "last_checked": "2026-11-28 18:30:24",
-   "last_seen": "2026-11-28 18:30:24",
+   "last_checked": "2026-11-29 12:30:29",
+   "last_seen": "2026-11-29 12:30:29",
    "source_feed": "dormant_watcher",
    "verified": true
   },
@@ -2053,8 +2083,8 @@
    "first_seen": "2026-11-22 19:03:57",
    "host": "epalengke.onrender.com",
    "hosting_platform": "Render",
-   "last_checked": "2026-11-28 18:30:24",
-   "last_seen": "2026-11-28 18:30:24",
+   "last_checked": "2026-11-29 12:30:29",
+   "last_seen": "2026-11-29 12:30:29",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -2638,8 +2668,8 @@
    "first_seen": "2026-10-22 12:04:58",
    "host": "femifresh3897-dev.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-11-29 12:10:10",
-   "last_seen": "2026-11-29 12:10:10",
+   "last_checked": "2026-11-29 13:10:10",
+   "last_seen": "2026-11-29 13:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -3613,8 +3643,8 @@
    "first_seen": "2026-11-19 19:17:33",
    "host": "jurjura-group.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-11-28 18:30:43",
-   "last_seen": "2026-11-28 18:30:43",
+   "last_checked": "2026-11-29 12:30:41",
+   "last_seen": "2026-11-29 12:30:41",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -3658,13 +3688,13 @@
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://kesu-ledger.pages.dev/",
+   "evidence_url": "https://kesu-ledger.pages.dev/login?next=%2F",
    "first_seen": "2026-10-20 06:54:05",
    "host": "kesu-ledger.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-11-29 09:44:07",
-   "last_seen": "2026-11-29 09:44:07",
-   "source_feed": "ct_monitor",
+   "last_checked": "2026-11-29 12:31:06",
+   "last_seen": "2026-11-29 12:31:06",
+   "source_feed": "urlscan_hunter",
    "verified": true
   },
   {
@@ -5042,8 +5072,8 @@
    "first_seen": "2026-10-20 11:14:25",
    "host": "ledger.hk.cn",
    "hosting_platform": "Other",
-   "last_checked": "2026-11-29 12:10:10",
-   "last_seen": "2026-11-29 12:10:10",
+   "last_checked": "2026-11-29 13:10:10",
+   "last_seen": "2026-11-29 13:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5478,7 +5508,7 @@
    "host": "ledgerr-comstart-eng.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-11-29 09:50:48",
-   "last_seen": "2026-11-29 09:50:48",
+   "last_seen": "2026-11-29 12:38:06",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7247,8 +7277,8 @@
    "first_seen": "2026-09-27 11:14:52",
    "host": "muet-confessions.eastasia.cloudapp.azure.com",
    "hosting_platform": "Microsoft Azure",
-   "last_checked": "2026-11-29 12:10:10",
-   "last_seen": "2026-11-29 12:10:10",
+   "last_checked": "2026-11-29 13:10:10",
+   "last_seen": "2026-11-29 13:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7817,8 +7847,8 @@
    "first_seen": "2026-11-28 19:07:38",
    "host": "pbg-support.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": null,
-   "last_seen": "2026-11-28 19:07:38",
+   "last_checked": "2026-11-29 12:30:10",
+   "last_seen": "2026-11-29 12:30:10",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -9188,6 +9218,21 @@
    "verified": true
   },
   {
+   "brand": "Trezor",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "http://sso-trezor-io-start-cdn-en.typedream.app/",
+   "first_seen": "2026-11-29 12:09:18",
+   "host": "sso-trezor-io-start-cdn-en.typedream.app",
+   "hosting_platform": "Typedream",
+   "last_checked": null,
+   "last_seen": "2026-11-29 12:09:18",
+   "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
    "brand": "Ledger",
    "category": "phishing",
    "corroboration_count": 1,
@@ -10490,6 +10535,21 @@
    "last_checked": "2026-11-29 04:48:34",
    "last_seen": "2026-11-29 12:09:18",
    "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Trust Wallet",
+   "category": "phishing",
+   "corroboration_count": 1,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://walletsupportlive-vc8n.vercel.app/",
+   "first_seen": "2026-10-26 11:56:19",
+   "host": "walletsupportlive-vc8n.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": "2026-11-29 13:10:10",
+   "last_seen": "2026-11-29 13:10:10",
+   "source_feed": "OpenPhish",
    "verified": true
   },
   {
