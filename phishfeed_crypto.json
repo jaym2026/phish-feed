@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 730,
- "generated_at": "2026-11-28T23:16:45Z",
+ "count": 731,
+ "generated_at": "2026-11-29T00:16:45Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -463,8 +463,8 @@
    "first_seen": "2026-09-06 11:15:24",
    "host": "binance-co.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-11-28 23:10:14",
-   "last_seen": "2026-11-28 23:10:14",
+   "last_checked": "2026-11-29 00:10:10",
+   "last_seen": "2026-11-29 00:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1439,7 +1439,7 @@
    "host": "docs-start-ledger-cdn.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-11-28 16:36:14",
-   "last_seen": "2026-11-28 16:36:14",
+   "last_seen": "2026-11-28 23:54:04",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -2563,8 +2563,8 @@
    "first_seen": "2026-10-22 12:04:58",
    "host": "femifresh3897-dev.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-11-28 23:10:14",
-   "last_seen": "2026-11-28 23:10:14",
+   "last_checked": "2026-11-29 00:10:10",
+   "last_seen": "2026-11-29 00:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -4263,7 +4263,7 @@
    "host": "ledger-com-start-ledger.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-11-28 22:01:55",
-   "last_seen": "2026-11-28 22:01:55",
+   "last_seen": "2026-11-28 23:54:04",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -4967,8 +4967,8 @@
    "first_seen": "2026-10-20 11:14:25",
    "host": "ledger.hk.cn",
    "hosting_platform": "Other",
-   "last_checked": "2026-11-28 23:10:14",
-   "last_seen": "2026-11-28 23:10:14",
+   "last_checked": "2026-11-29 00:10:10",
+   "last_seen": "2026-11-29 00:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5718,7 +5718,7 @@
    "host": "ledgr-com-pages.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-11-28 22:08:25",
-   "last_seen": "2026-11-28 22:08:25",
+   "last_seen": "2026-11-28 23:22:10",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7172,8 +7172,8 @@
    "first_seen": "2026-09-27 11:14:52",
    "host": "muet-confessions.eastasia.cloudapp.azure.com",
    "hosting_platform": "Microsoft Azure",
-   "last_checked": "2026-11-28 23:10:14",
-   "last_seen": "2026-11-28 23:10:14",
+   "last_checked": "2026-11-29 00:10:10",
+   "last_seen": "2026-11-29 00:10:10",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7731,6 +7731,21 @@
    "last_seen": "2026-11-28 16:31:05",
    "source_feed": "PhishTank",
    "verified": false
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://pbg-support.pages.dev/",
+   "first_seen": "2026-11-28 19:07:38",
+   "host": "pbg-support.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": null,
+   "last_seen": "2026-11-28 19:07:38",
+   "source_feed": "urlscan_hunter",
+   "verified": true
   },
   {
    "brand": "Ledger",
