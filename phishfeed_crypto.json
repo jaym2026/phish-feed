@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 743,
- "generated_at": "2026-12-02T23:17:01Z",
+ "count": 745,
+ "generated_at": "2026-12-03T00:17:07Z",
  "hosts": [
   {
    "brand": "Kraken",
@@ -540,6 +540,21 @@
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-02 22:07:06",
    "last_seen": "2026-12-02 22:07:06",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://beit-yitzhak-ledger.pages.dev/",
+   "first_seen": "2026-12-02 11:54:05",
+   "host": "beit-yitzhak-ledger.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-02 21:33:12",
+   "last_seen": "2026-12-02 21:33:12",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -1231,6 +1246,21 @@
    "last_checked": "2026-12-02 06:30:16",
    "last_seen": "2026-12-02 06:30:16",
    "source_feed": "urlscan_hunter",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://couple-ledger-czw.pages.dev/",
+   "first_seen": "2026-12-02 14:22:05",
+   "host": "couple-ledger-czw.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-02 21:35:27",
+   "last_seen": "2026-12-02 21:35:27",
+   "source_feed": "ct_monitor",
    "verified": true
   },
   {
@@ -4277,8 +4307,8 @@
    "first_seen": "2026-09-13 11:13:02",
    "host": "ledgeiostart.zapier.app",
    "hosting_platform": "Zapier",
-   "last_checked": "2026-12-02 23:10:17",
-   "last_seen": "2026-12-02 23:10:17",
+   "last_checked": "2026-12-03 00:10:18",
+   "last_seen": "2026-12-03 00:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5747,8 +5777,8 @@
    "first_seen": "2026-07-10 11:18:46",
    "host": "ledgersttret.zapier.app",
    "hosting_platform": "Zapier",
-   "last_checked": "2026-12-02 23:10:16",
-   "last_seen": "2026-12-02 23:10:16",
+   "last_checked": "2026-12-03 00:10:18",
+   "last_seen": "2026-12-03 00:10:18",
    "source_feed": "PhishTank",
    "verified": true
   },
