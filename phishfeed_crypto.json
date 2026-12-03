@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 747,
- "generated_at": "2026-12-03T12:16:56Z",
+ "count": 749,
+ "generated_at": "2026-12-03T13:16:58Z",
  "hosts": [
   {
    "brand": "Kraken",
@@ -3844,6 +3844,21 @@
    "verified": true
   },
   {
+   "brand": "Binance",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://jokerffstore.netlify.app/",
+   "first_seen": "2026-12-02 19:08:17",
+   "host": "jokerffstore.netlify.app",
+   "hosting_platform": "Netlify",
+   "last_checked": "2026-12-03 12:30:17",
+   "last_seen": "2026-12-03 12:30:17",
+   "source_feed": "urlscan_hunter",
+   "verified": true
+  },
+  {
    "brand": "MEXC",
    "category": "phishing",
    "corroboration_count": 0,
@@ -4337,8 +4352,8 @@
    "first_seen": "2026-09-13 11:13:02",
    "host": "ledgeiostart.zapier.app",
    "hosting_platform": "Zapier",
-   "last_checked": "2026-12-03 12:10:18",
-   "last_seen": "2026-12-03 12:10:18",
+   "last_checked": "2026-12-03 13:10:29",
+   "last_seen": "2026-12-03 13:10:29",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -4353,7 +4368,7 @@
    "host": "ledger--com--starts.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-03 05:20:09",
-   "last_seen": "2026-12-03 05:20:09",
+   "last_seen": "2026-12-03 12:54:05",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -5080,6 +5095,21 @@
   {
    "brand": "Ledger",
    "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "root_kit",
+   "evidence_url": "https://ledger-setup-hub.com/",
+   "first_seen": "2026-08-05 16:48:31",
+   "host": "ledger-setup-hub.com",
+   "hosting_platform": "Other",
+   "last_checked": "2026-12-03 09:40:44",
+   "last_seen": "2026-12-03 12:22:08",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
    "corroboration_count": 1,
    "crypto": true,
    "dns_reason": "platform_tenant",
@@ -5792,8 +5822,8 @@
    "first_seen": "2026-07-10 11:18:46",
    "host": "ledgersttret.zapier.app",
    "hosting_platform": "Zapier",
-   "last_checked": "2026-12-03 12:10:18",
-   "last_seen": "2026-12-03 12:10:18",
+   "last_checked": "2026-12-03 13:10:29",
+   "last_seen": "2026-12-03 13:10:29",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -6168,7 +6198,7 @@
    "host": "ledgr-live-dsktp.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-03 05:21:56",
-   "last_seen": "2026-12-03 05:21:56",
+   "last_seen": "2026-12-03 12:54:05",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -9963,7 +9993,7 @@
    "host": "trezr-hardwae-wall.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-03 10:10:45",
-   "last_seen": "2026-12-03 10:10:45",
+   "last_seen": "2026-12-03 12:22:07",
    "source_feed": "ct_monitor",
    "verified": true
   },
