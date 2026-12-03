@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 749,
- "generated_at": "2026-12-03T13:16:58Z",
+ "count": 750,
+ "generated_at": "2026-12-03T14:16:52Z",
  "hosts": [
   {
    "brand": "Kraken",
@@ -554,7 +554,7 @@
    "host": "begin-bridge-trezro-io-cdn.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-03 05:20:34",
-   "last_seen": "2026-12-03 05:20:34",
+   "last_seen": "2026-12-03 13:22:08",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -569,7 +569,7 @@
    "host": "beit-yitzhak-ledger.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-03 04:48:19",
-   "last_seen": "2026-12-03 04:48:19",
+   "last_seen": "2026-12-03 13:22:08",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -1307,6 +1307,21 @@
    "last_seen": "2026-12-03 10:11:31",
    "source_feed": "ct_monitor",
    "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://crypto-app-fe-psi.vercel.app/",
+   "first_seen": "2026-12-03 12:12:32",
+   "host": "crypto-app-fe-psi.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-03 12:12:32",
+   "source_feed": "OpenPhish",
+   "verified": false
   },
   {
    "brand": "Ledger",
@@ -4352,8 +4367,8 @@
    "first_seen": "2026-09-13 11:13:02",
    "host": "ledgeiostart.zapier.app",
    "hosting_platform": "Zapier",
-   "last_checked": "2026-12-03 13:10:29",
-   "last_seen": "2026-12-03 13:10:29",
+   "last_checked": "2026-12-03 14:10:16",
+   "last_seen": "2026-12-03 14:10:16",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5822,8 +5837,8 @@
    "first_seen": "2026-07-10 11:18:46",
    "host": "ledgersttret.zapier.app",
    "hosting_platform": "Zapier",
-   "last_checked": "2026-12-03 13:10:29",
-   "last_seen": "2026-12-03 13:10:29",
+   "last_checked": "2026-12-03 14:10:16",
+   "last_seen": "2026-12-03 14:10:16",
    "source_feed": "PhishTank",
    "verified": true
   },
