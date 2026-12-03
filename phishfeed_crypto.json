@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 750,
- "generated_at": "2026-12-03T19:16:45Z",
+ "count": 748,
+ "generated_at": "2026-12-03T20:16:41Z",
  "hosts": [
   {
    "brand": "Kraken",
@@ -4360,21 +4360,6 @@
   {
    "brand": "Ledger",
    "category": "phishing",
-   "corroboration_count": 1,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://ledgeiostart.zapier.app/",
-   "first_seen": "2026-09-13 11:13:02",
-   "host": "ledgeiostart.zapier.app",
-   "hosting_platform": "Zapier",
-   "last_checked": "2026-12-03 19:10:12",
-   "last_seen": "2026-12-03 19:10:12",
-   "source_feed": "OpenPhish",
-   "verified": true
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "platform_tenant",
@@ -5825,21 +5810,6 @@
    "last_checked": "2026-12-03 16:43:51",
    "last_seen": "2026-12-03 16:43:51",
    "source_feed": "ct_monitor",
-   "verified": true
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
-   "corroboration_count": 1,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://ledgersttret.zapier.app/",
-   "first_seen": "2026-07-10 11:18:46",
-   "host": "ledgersttret.zapier.app",
-   "hosting_platform": "Zapier",
-   "last_checked": "2026-12-03 19:10:12",
-   "last_seen": "2026-12-03 19:10:12",
-   "source_feed": "PhishTank",
    "verified": true
   },
   {
