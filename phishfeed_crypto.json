@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 751,
- "generated_at": "2026-12-05T13:16:44Z",
+ "count": 752,
+ "generated_at": "2026-12-05T14:16:44Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -8796,6 +8796,21 @@
    "last_seen": "2026-12-05 09:48:12",
    "source_feed": "ct_monitor",
    "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "http://ripple-bank-nine.vercel.app/",
+   "first_seen": "2026-12-05 12:10:07",
+   "host": "ripple-bank-nine.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-05 12:10:07",
+   "source_feed": "OpenPhish",
+   "verified": false
   },
   {
    "brand": "Ledger",
