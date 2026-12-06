@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 748,
- "generated_at": "2026-12-05T23:16:48Z",
+ "count": 749,
+ "generated_at": "2026-12-06T00:16:45Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -2901,6 +2901,21 @@
   {
    "brand": "Ledger",
    "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ganmei-work-ledger.pages.dev/",
+   "first_seen": "2026-12-05 14:38:06",
+   "host": "ganmei-work-ledger.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-05 21:37:20",
+   "last_seen": "2026-12-05 21:37:20",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
    "corroboration_count": 1,
    "crypto": true,
    "dns_reason": "platform_tenant",
@@ -5208,7 +5223,7 @@
    "host": "ledger.hk.cn",
    "hosting_platform": "Other",
    "last_checked": "2026-12-05 17:16:22",
-   "last_seen": "2026-12-05 17:16:22",
+   "last_seen": "2026-12-06 00:07:59",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5822,8 +5837,8 @@
    "first_seen": "2026-09-20 11:14:25",
    "host": "ledgerwalleet.webador.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-05 23:10:12",
-   "last_seen": "2026-12-05 23:10:12",
+   "last_checked": "2026-12-06 00:10:44",
+   "last_seen": "2026-12-06 00:10:44",
    "source_feed": "OpenPhish",
    "verified": true
   },
