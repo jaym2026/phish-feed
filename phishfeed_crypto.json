@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 769,
- "generated_at": "2026-12-07T12:16:32Z",
+ "count": 771,
+ "generated_at": "2026-12-07T13:16:36Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -1048,8 +1048,8 @@
    "first_seen": "2026-11-03 19:02:46",
    "host": "cbc-accounting-334f2.web.app",
    "hosting_platform": "Firebase",
-   "last_checked": "2026-12-06 18:32:33",
-   "last_seen": "2026-12-06 18:32:33",
+   "last_checked": "2026-12-07 12:31:09",
+   "last_seen": "2026-12-07 12:31:09",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -1078,8 +1078,8 @@
    "first_seen": "2026-12-02 12:09:35",
    "host": "cherryanastylinko099.qzz.io",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 12:10:15",
-   "last_seen": "2026-12-07 12:10:15",
+   "last_checked": "2026-12-07 13:10:11",
+   "last_seen": "2026-12-07 13:10:11",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1201,6 +1201,21 @@
    "last_checked": "2026-12-07 10:32:22",
    "last_seen": "2026-12-07 12:11:52",
    "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Coldcard",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "root_kit",
+   "evidence_url": "https://coldcard-bitcoin-guide.com/",
+   "first_seen": "2026-10-03 21:54:05",
+   "host": "coldcard-bitcoin-guide.com",
+   "hosting_platform": "Other",
+   "last_checked": "2026-12-07 05:17:20",
+   "last_seen": "2026-12-07 12:22:04",
+   "source_feed": "ct_monitor",
    "verified": true
   },
   {
@@ -1348,8 +1363,8 @@
    "first_seen": "2026-09-25 18:03:39",
    "host": "contrack-297.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 18:30:19",
-   "last_seen": "2026-12-06 18:30:19",
+   "last_checked": "2026-12-07 12:30:20",
+   "last_seen": "2026-12-07 12:30:20",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -1783,8 +1798,8 @@
    "first_seen": "2026-09-02 11:15:52",
    "host": "digitalcurrencysupport.blogspot.com",
    "hosting_platform": "Blogspot",
-   "last_checked": "2026-12-06 18:30:51",
-   "last_seen": "2026-12-06 18:30:51",
+   "last_checked": "2026-12-07 12:30:55",
+   "last_seen": "2026-12-07 12:30:55",
    "source_feed": "payload_hunter",
    "verified": true
   },
@@ -2113,8 +2128,8 @@
    "first_seen": "2026-11-18 19:15:47",
    "host": "ebtron-pcb.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 18:30:30",
-   "last_seen": "2026-12-06 18:30:30",
+   "last_checked": "2026-12-07 12:30:34",
+   "last_seen": "2026-12-07 12:30:34",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -2143,8 +2158,8 @@
    "first_seen": "2026-10-19 18:09:08",
    "host": "eduledger-acc.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 18:30:51",
-   "last_seen": "2026-12-06 18:30:51",
+   "last_checked": "2026-12-07 12:30:55",
+   "last_seen": "2026-12-07 12:30:55",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -3958,8 +3973,8 @@
    "first_seen": "2026-11-12 19:07:22",
    "host": "iron-nations.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-06 18:30:51",
-   "last_seen": "2026-12-06 18:30:51",
+   "last_checked": "2026-12-07 12:31:00",
+   "last_seen": "2026-12-07 12:31:00",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -6032,8 +6047,8 @@
    "first_seen": "2026-09-20 11:14:25",
    "host": "ledgerwalleet.webador.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 12:10:15",
-   "last_seen": "2026-12-07 12:10:15",
+   "last_checked": "2026-12-07 13:10:11",
+   "last_seen": "2026-12-07 13:10:11",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -9167,8 +9182,8 @@
    "first_seen": "2026-10-04 18:07:25",
    "host": "scaner-web-3uu.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 18:30:36",
-   "last_seen": "2026-12-06 18:30:36",
+   "last_checked": "2026-12-07 12:30:40",
+   "last_seen": "2026-12-07 12:30:40",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -9647,8 +9662,8 @@
    "first_seen": "2026-11-18 19:16:31",
    "host": "sritex-crm.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 18:30:30",
-   "last_seen": "2026-12-06 18:30:30",
+   "last_checked": "2026-12-07 12:30:34",
+   "last_seen": "2026-12-07 12:30:34",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -10052,8 +10067,8 @@
    "first_seen": "2026-10-23 18:01:44",
    "host": "syntax-ai-agents-catalog-d119dc.gitlab.io",
    "hosting_platform": "GitLab Pages",
-   "last_checked": "2026-12-06 18:32:33",
-   "last_seen": "2026-12-06 18:32:33",
+   "last_checked": "2026-12-07 12:31:09",
+   "last_seen": "2026-12-07 12:31:09",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -10247,8 +10262,8 @@
    "first_seen": "2026-09-25 18:05:48",
    "host": "tradego-finance-mike-preview.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 18:30:19",
-   "last_seen": "2026-12-06 18:30:19",
+   "last_checked": "2026-12-07 12:30:20",
+   "last_seen": "2026-12-07 12:30:20",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -10281,6 +10296,21 @@
    "last_seen": "2026-12-07 12:11:49",
    "source_feed": "phishunt",
    "verified": false
+  },
+  {
+   "brand": "Trezor",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "root_kit",
+   "evidence_url": "https://trezorstart.net/",
+   "first_seen": "2026-12-06 05:06:05",
+   "host": "trezorstart.net",
+   "hosting_platform": "Other",
+   "last_checked": "2026-12-07 05:11:40",
+   "last_seen": "2026-12-07 12:11:53",
+   "source_feed": "ct_monitor",
+   "verified": true
   },
   {
    "brand": "Trezor",
