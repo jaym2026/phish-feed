@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 758,
- "generated_at": "2026-12-07T06:16:30Z",
+ "count": 759,
+ "generated_at": "2026-12-07T07:16:34Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -60,6 +60,21 @@
    "hosting_platform": "Other",
    "last_checked": "2026-12-06 22:35:55",
    "last_seen": "2026-12-06 22:35:55",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Binance",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "young_domain",
+   "evidence_url": "https://904313-binance.com/",
+   "first_seen": "2026-12-01 05:06:04",
+   "host": "904313-binance.com",
+   "hosting_platform": "Other",
+   "last_checked": "2026-12-07 06:51:12",
+   "last_seen": "2026-12-07 06:51:12",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -1048,8 +1063,8 @@
    "first_seen": "2026-12-02 12:09:35",
    "host": "cherryanastylinko099.qzz.io",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 06:10:14",
-   "last_seen": "2026-12-07 06:10:14",
+   "last_checked": "2026-12-07 07:10:11",
+   "last_seen": "2026-12-07 07:10:11",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -3943,8 +3958,8 @@
    "first_seen": "2026-12-02 19:08:17",
    "host": "jokerffstore.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-06 12:30:31",
-   "last_seen": "2026-12-06 12:30:31",
+   "last_checked": "2026-12-07 06:30:30",
+   "last_seen": "2026-12-07 06:30:30",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -3958,8 +3973,8 @@
    "first_seen": "2026-11-19 19:17:33",
    "host": "jurjura-group.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-06 12:30:11",
-   "last_seen": "2026-12-06 12:30:11",
+   "last_checked": "2026-12-07 06:30:10",
+   "last_seen": "2026-12-07 06:30:10",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -5957,8 +5972,8 @@
    "first_seen": "2026-09-20 11:14:25",
    "host": "ledgerwalleet.webador.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 06:10:14",
-   "last_seen": "2026-12-07 06:10:14",
+   "last_checked": "2026-12-07 07:10:11",
+   "last_seen": "2026-12-07 07:10:11",
    "source_feed": "OpenPhish",
    "verified": true
   },
