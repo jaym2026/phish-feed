@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 760,
- "generated_at": "2026-12-07T23:16:35Z",
+ "count": 762,
+ "generated_at": "2026-12-08T00:16:34Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -1018,8 +1018,8 @@
    "first_seen": "2026-12-02 12:09:35",
    "host": "cherryanastylinko099.qzz.io",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 23:10:13",
-   "last_seen": "2026-12-07 23:10:13",
+   "last_checked": "2026-12-08 00:10:15",
+   "last_seen": "2026-12-08 00:10:15",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1123,8 +1123,8 @@
    "first_seen": "2026-12-07 12:11:53",
    "host": "coinbaseupdate.weebly.com",
    "hosting_platform": "Weebly",
-   "last_checked": "2026-12-07 23:10:16",
-   "last_seen": "2026-12-07 23:10:16",
+   "last_checked": "2026-12-08 00:10:18",
+   "last_seen": "2026-12-08 00:10:18",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -3369,6 +3369,21 @@
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "platform_tenant",
+   "evidence_url": "https://hod-ledger-red-eln.pages.dev/",
+   "first_seen": "2026-12-07 14:38:04",
+   "host": "hod-ledger-red-eln.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-07 21:39:44",
+   "last_seen": "2026-12-07 21:39:44",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
    "evidence_url": "https://hod-ledger-standby.pages.dev/",
    "first_seen": "2026-12-04 20:38:05",
    "host": "hod-ledger-standby.pages.dev",
@@ -3405,6 +3420,21 @@
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-07 22:35:52",
    "last_seen": "2026-12-07 22:35:52",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://home-ledger-2f8.pages.dev/",
+   "first_seen": "2026-12-04 21:22:05",
+   "host": "home-ledger-2f8.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-07 17:27:41",
+   "last_seen": "2026-12-07 17:27:41",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -5927,8 +5957,8 @@
    "first_seen": "2026-09-20 11:14:25",
    "host": "ledgerwalleet.webador.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 23:10:13",
-   "last_seen": "2026-12-07 23:10:13",
+   "last_checked": "2026-12-08 00:10:15",
+   "last_seen": "2026-12-08 00:10:15",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10157,8 +10187,8 @@
    "first_seen": "2026-12-06 05:06:05",
    "host": "trezorstart.net",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-07 23:10:13",
-   "last_seen": "2026-12-07 23:10:13",
+   "last_checked": "2026-12-08 00:10:16",
+   "last_seen": "2026-12-08 00:10:16",
    "source_feed": "ct_monitor",
    "verified": true
   },
