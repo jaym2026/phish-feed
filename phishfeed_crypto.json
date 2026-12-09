@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 761,
- "generated_at": "2026-12-08T23:16:35Z",
+ "count": 765,
+ "generated_at": "2026-12-09T00:16:38Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -1003,8 +1003,8 @@
    "first_seen": "2026-12-02 12:09:35",
    "host": "cherryanastylinko099.qzz.io",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-08 23:10:21",
-   "last_seen": "2026-12-08 23:10:21",
+   "last_checked": "2026-12-09 00:10:22",
+   "last_seen": "2026-12-09 00:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1108,8 +1108,8 @@
    "first_seen": "2026-12-07 12:11:53",
    "host": "coinbaseupdate.weebly.com",
    "hosting_platform": "Weebly",
-   "last_checked": "2026-12-08 23:10:21",
-   "last_seen": "2026-12-08 23:10:21",
+   "last_checked": "2026-12-09 00:10:22",
+   "last_seen": "2026-12-09 00:10:22",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -3889,6 +3889,21 @@
    "verified": true
   },
   {
+   "brand": "Phantom",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://it-phantom.pages.dev/",
+   "first_seen": "2026-12-08 13:38:05",
+   "host": "it-phantom.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-08 22:11:55",
+   "last_seen": "2026-12-08 22:11:55",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
    "brand": "Ledger",
    "category": "phishing",
    "corroboration_count": 0,
@@ -5689,6 +5704,36 @@
    "hosting_platform": "Other",
    "last_checked": "2026-12-08 21:52:46",
    "last_seen": "2026-12-08 21:52:46",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ledgerly-aslan-demo.pages.dev/",
+   "first_seen": "2026-12-08 14:54:04",
+   "host": "ledgerly-aslan-demo.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-08 22:13:12",
+   "last_seen": "2026-12-08 22:13:12",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ledgerly-cloud-43u.pages.dev/",
+   "first_seen": "2026-12-08 13:54:06",
+   "host": "ledgerly-cloud-43u.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-08 22:11:55",
+   "last_seen": "2026-12-08 22:11:55",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7948,6 +7993,21 @@
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "platform_tenant",
+   "evidence_url": "https://osama-ledger-k7x4q9.pages.dev/",
+   "first_seen": "2026-12-04 17:22:08",
+   "host": "osama-ledger-k7x4q9.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-08 21:43:21",
+   "last_seen": "2026-12-08 21:43:21",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
    "evidence_url": "https://ot-ledger.pages.dev/",
    "first_seen": "2026-11-10 17:06:18",
    "host": "ot-ledger.pages.dev",
@@ -8463,7 +8523,7 @@
    "host": "pnk-ledger-v2.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-08 21:46:48",
-   "last_seen": "2026-12-08 21:46:48",
+   "last_seen": "2026-12-08 23:22:04",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -9633,7 +9693,7 @@
    "host": "start-ledger-1bh.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-08 16:47:05",
-   "last_seen": "2026-12-08 16:47:05",
+   "last_seen": "2026-12-09 00:06:04",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -10157,8 +10217,8 @@
    "first_seen": "2026-12-06 05:06:05",
    "host": "trezorstart.net",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-08 23:10:21",
-   "last_seen": "2026-12-08 23:10:21",
+   "last_checked": "2026-12-09 00:10:22",
+   "last_seen": "2026-12-09 00:10:22",
    "source_feed": "ct_monitor",
    "verified": true
   },
