@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 773,
- "generated_at": "2026-12-10T11:16:39Z",
+ "count": 777,
+ "generated_at": "2026-12-10T12:16:39Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -1138,8 +1138,8 @@
    "first_seen": "2026-12-07 12:11:53",
    "host": "coinbaseupdate.weebly.com",
    "hosting_platform": "Weebly",
-   "last_checked": "2026-12-10 09:10:16",
-   "last_seen": "2026-12-10 09:10:16",
+   "last_checked": "2026-12-10 12:10:17",
+   "last_seen": "2026-12-10 12:10:17",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -3694,6 +3694,21 @@
    "verified": true
   },
   {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://hyhx-ledger-proxy-test.pages.dev/",
+   "first_seen": "2026-12-10 07:06:06",
+   "host": "hyhx-ledger-proxy-test.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-10 10:37:22",
+   "last_seen": "2026-12-10 10:37:22",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
    "brand": "Kraken",
    "category": "phishing",
    "corroboration_count": 0,
@@ -4615,6 +4630,21 @@
   {
    "brand": "Ledger",
    "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ledger-book-ezr.pages.dev/",
+   "first_seen": "2026-12-10 09:06:04",
+   "host": "ledger-book-ezr.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-10 10:37:23",
+   "last_seen": "2026-12-10 10:37:23",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
    "corroboration_count": 1,
    "crypto": true,
    "dns_reason": "platform_tenant",
@@ -4864,6 +4894,21 @@
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-10 05:21:47",
    "last_seen": "2026-12-10 05:21:47",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ledger-gap.pages.dev/",
+   "first_seen": "2026-12-09 16:54:04",
+   "host": "ledger-gap.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-10 11:27:55",
+   "last_seen": "2026-12-10 11:27:55",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7310,6 +7355,21 @@
    "last_checked": "2026-12-10 10:49:47",
    "last_seen": "2026-12-10 10:49:47",
    "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://maeip-ledger.pages.dev/",
+   "first_seen": "2026-12-10 02:22:06",
+   "host": "maeip-ledger.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-10 10:42:45",
+   "last_seen": "2026-12-10 10:42:45",
+   "source_feed": "ct_monitor",
    "verified": true
   },
   {
@@ -10292,8 +10352,8 @@
    "first_seen": "2026-12-09 12:14:11",
    "host": "trezor-wallets-json-loading.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-10 09:10:16",
-   "last_seen": "2026-12-10 09:10:16",
+   "last_checked": "2026-12-10 12:10:17",
+   "last_seen": "2026-12-10 12:10:17",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -10307,8 +10367,8 @@
    "first_seen": "2026-12-09 12:14:11",
    "host": "trezor-wallets-json-patch.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-10 09:10:16",
-   "last_seen": "2026-12-10 09:10:16",
+   "last_checked": "2026-12-10 12:10:17",
+   "last_seen": "2026-12-10 12:10:17",
    "source_feed": "OpenPhish",
    "verified": false
   },
