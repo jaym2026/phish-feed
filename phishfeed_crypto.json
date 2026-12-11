@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 438,
- "generated_at": "2026-12-11T13:16:25Z",
+ "count": 439,
+ "generated_at": "2026-12-11T14:16:26Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -392,6 +392,21 @@
    "last_seen": "2026-12-11 12:17:59",
    "source_feed": "OpenPhish",
    "verified": true
+  },
+  {
+   "brand": "Coinbase",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://coinbases-support.vercel.app/",
+   "first_seen": "2026-12-11 12:18:01",
+   "host": "coinbases-support.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-11 12:18:01",
+   "source_feed": "OpenPhish",
+   "verified": false
   },
   {
    "brand": "Coinbase",
@@ -1573,8 +1588,8 @@
    "first_seen": "2026-12-10 12:18:23",
    "host": "getexodus.net",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-11 13:10:15",
-   "last_seen": "2026-12-11 13:10:15",
+   "last_checked": "2026-12-11 14:10:18",
+   "last_seen": "2026-12-11 14:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5758,8 +5773,8 @@
    "first_seen": "2026-12-09 12:14:11",
    "host": "trezor-wallets-json-loading.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-11 13:10:15",
-   "last_seen": "2026-12-11 13:10:15",
+   "last_checked": "2026-12-11 14:10:18",
+   "last_seen": "2026-12-11 14:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -5773,8 +5788,8 @@
    "first_seen": "2026-12-09 12:14:11",
    "host": "trezor-wallets-json-patch.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-11 13:10:15",
-   "last_seen": "2026-12-11 13:10:15",
+   "last_checked": "2026-12-11 14:10:18",
+   "last_seen": "2026-12-11 14:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -5939,7 +5954,7 @@
    "host": "un-starts-trezr.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-11 10:43:02",
-   "last_seen": "2026-12-11 10:43:02",
+   "last_seen": "2026-12-11 13:54:05",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -6486,7 +6501,7 @@
   {
    "brand": "Exodus",
    "category": "phishing",
-   "corroboration_count": 0,
+   "corroboration_count": 2,
    "crypto": true,
    "dns_reason": "platform_tenant",
    "evidence_url": "https://wwwexoduscom.vercel.app/contact.html",
