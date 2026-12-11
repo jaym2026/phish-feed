@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 1752,
- "generated_at": "2026-12-11T11:16:26Z",
+ "count": 1754,
+ "generated_at": "2026-12-11T12:16:25Z",
  "hosts": [
   {
    "brand": "Instagram",
@@ -452,8 +452,8 @@
    "first_seen": "2026-08-09 09:05:18",
    "host": "6492a5f23e5748270cde9028--fantastic-cranachan-859f3d.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-11 04:23:39",
-   "last_seen": "2026-12-11 04:23:39",
+   "last_checked": "2026-12-11 11:35:54",
+   "last_seen": "2026-12-11 11:35:54",
    "source_feed": "platform_hunter",
    "verified": true
   },
@@ -767,8 +767,8 @@
    "first_seen": "2026-06-22 11:15:43",
    "host": "adityapandey87.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-11 04:27:59",
-   "last_seen": "2026-12-11 04:27:59",
+   "last_checked": "2026-12-11 11:38:56",
+   "last_seen": "2026-12-11 11:38:56",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -4502,8 +4502,8 @@
    "first_seen": "2026-07-23 20:32:03",
    "host": "com-start-ledger-cdn-dre.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:23:39",
-   "last_seen": "2026-12-11 04:23:39",
+   "last_checked": "2026-12-11 11:35:54",
+   "last_seen": "2026-12-11 11:35:54",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -6352,8 +6352,8 @@
    "first_seen": "2026-07-25 10:48:02",
    "host": "download-ledger-live.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:23:39",
-   "last_seen": "2026-12-11 04:23:39",
+   "last_checked": "2026-12-11 11:35:54",
+   "last_seen": "2026-12-11 11:35:54",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7223,7 +7223,7 @@
    "host": "engineplatformtoreformpending.s3.us-central-1.ionoscloud.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-11 04:48:59",
-   "last_seen": "2026-12-11 04:48:59",
+   "last_seen": "2026-12-11 12:01:33",
    "source_feed": "discord_webhook_hunter",
    "verified": true
   },
@@ -7372,8 +7372,8 @@
    "first_seen": "2026-10-29 11:16:38",
    "host": "erp.ggcc-orange.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-11 04:23:17",
-   "last_seen": "2026-12-11 04:23:17",
+   "last_checked": "2026-12-11 11:31:38",
+   "last_seen": "2026-12-11 11:31:38",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -9697,8 +9697,8 @@
    "first_seen": "2026-07-24 06:32:03",
    "host": "home-live-ed-ledgeer.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:23:39",
-   "last_seen": "2026-12-11 04:23:39",
+   "last_checked": "2026-12-11 11:35:54",
+   "last_seen": "2026-12-11 11:35:54",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -10207,8 +10207,8 @@
    "first_seen": "2026-07-23 23:16:02",
    "host": "information-ledgrlive-us.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:23:39",
-   "last_seen": "2026-12-11 04:23:39",
+   "last_checked": "2026-12-11 11:35:54",
+   "last_seen": "2026-12-11 11:35:54",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -11760,6 +11760,21 @@
   {
    "brand": "Ledger",
    "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ledger-admin-as0.pages.dev/",
+   "first_seen": "2026-12-11 07:38:07",
+   "host": "ledger-admin-as0.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-11 10:39:18",
+   "last_seen": "2026-12-11 10:39:18",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
    "corroboration_count": 1,
    "crypto": true,
    "dns_reason": "platform_tenant",
@@ -12112,8 +12127,8 @@
    "first_seen": "2026-07-22 12:32:05",
    "host": "ledger-live-desktop-wlt.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:23:17",
-   "last_seen": "2026-12-11 04:23:17",
+   "last_checked": "2026-12-11 11:31:38",
+   "last_seen": "2026-12-11 11:31:38",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -12697,8 +12712,8 @@
    "first_seen": "2026-07-22 02:32:02",
    "host": "ledgerus-com-start.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:18:47",
-   "last_seen": "2026-12-11 04:18:47",
+   "last_checked": "2026-12-11 11:28:02",
+   "last_seen": "2026-12-11 11:28:02",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -13057,8 +13072,8 @@
    "first_seen": "2026-07-22 00:16:02",
    "host": "ledgr-safe.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:18:47",
-   "last_seen": "2026-12-11 04:18:47",
+   "last_checked": "2026-12-11 11:28:02",
+   "last_seen": "2026-12-11 11:28:02",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -13432,8 +13447,8 @@
    "first_seen": "2026-10-29 11:16:39",
    "host": "ledzer-live.square.site",
    "hosting_platform": "Square",
-   "last_checked": "2026-12-11 04:23:39",
-   "last_seen": "2026-12-11 04:23:39",
+   "last_checked": "2026-12-11 11:35:54",
+   "last_seen": "2026-12-11 11:35:54",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -14542,8 +14557,8 @@
    "first_seen": "2026-07-23 00:48:02",
    "host": "main-live-wallet-ledger.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-11 04:23:17",
-   "last_seen": "2026-12-11 04:23:17",
+   "last_checked": "2026-12-11 11:31:38",
+   "last_seen": "2026-12-11 11:31:38",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -20407,8 +20422,8 @@
    "first_seen": "2026-10-29 11:16:38",
    "host": "securetechnologies.ae",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-11 04:23:17",
-   "last_seen": "2026-12-11 04:23:17",
+   "last_checked": "2026-12-11 11:31:38",
+   "last_seen": "2026-12-11 11:31:38",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -24097,6 +24112,21 @@
    "last_checked": "2026-12-11 05:56:52",
    "last_seen": "2026-12-11 05:56:52",
    "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://vita-ledger.pages.dev/",
+   "first_seen": "2026-12-10 00:38:16",
+   "host": "vita-ledger.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-11 05:51:28",
+   "last_seen": "2026-12-11 05:51:28",
+   "source_feed": "ct_monitor",
    "verified": true
   },
   {
