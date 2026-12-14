@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 455,
- "generated_at": "2026-12-14T13:16:17Z",
+ "count": 457,
+ "generated_at": "2026-12-14T14:16:20Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -107,6 +107,21 @@
    "last_seen": "2026-12-14 10:59:01",
    "source_feed": "ct_monitor",
    "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://appsupportledger-live-logincdnus.vercel.app/ledger%20form/index.html",
+   "first_seen": "2026-12-14 12:22:11",
+   "host": "appsupportledger-live-logincdnus.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-14 12:22:11",
+   "source_feed": "OpenPhish",
+   "verified": false
   },
   {
    "brand": "Other",
@@ -388,8 +403,8 @@
    "first_seen": "2026-11-10 12:18:49",
    "host": "coinbase-supportdesk.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-14 13:10:42",
-   "last_seen": "2026-12-14 13:10:42",
+   "last_checked": "2026-12-14 14:10:43",
+   "last_seen": "2026-12-14 14:10:43",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5867,6 +5882,21 @@
    "last_seen": "2026-12-14 11:46:24",
    "source_feed": "ct_monitor",
    "verified": true
+  },
+  {
+   "brand": "Coinbase",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "http://support-coinbase-help.vercel.app/",
+   "first_seen": "2026-12-14 12:22:11",
+   "host": "support-coinbase-help.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-14 12:22:11",
+   "source_feed": "OpenPhish",
+   "verified": false
   },
   {
    "brand": "Ledger",
