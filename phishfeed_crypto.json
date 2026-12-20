@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 514,
- "generated_at": "2026-12-20T13:16:18Z",
+ "count": 517,
+ "generated_at": "2026-12-20T14:16:30Z",
  "hosts": [
   {
    "brand": "Binance",
@@ -208,8 +208,8 @@
    "first_seen": "2026-12-14 12:22:11",
    "host": "ask-leggerlogin-usa.weebly.com",
    "hosting_platform": "Weebly",
-   "last_checked": "2026-12-20 13:10:22",
-   "last_seen": "2026-12-20 13:10:22",
+   "last_checked": "2026-12-20 14:10:24",
+   "last_seen": "2026-12-20 14:10:24",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -634,6 +634,21 @@
    "verified": true
   },
   {
+   "brand": "Coinbase",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "http://coinbasewalletsupport.vercel.app/",
+   "first_seen": "2026-12-05 12:10:07",
+   "host": "coinbasewalletsupport.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": "2026-12-20 11:03:48",
+   "last_seen": "2026-12-20 12:12:07",
+   "source_feed": "OpenPhish",
+   "verified": false
+  },
+  {
    "brand": "Coldcard",
    "category": "phishing",
    "corroboration_count": 0,
@@ -943,8 +958,8 @@
    "first_seen": "2026-11-17 12:11:15",
    "host": "cryptocomultlogin.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-20 13:10:14",
-   "last_seen": "2026-12-20 13:10:14",
+   "last_checked": "2026-12-20 14:10:18",
+   "last_seen": "2026-12-20 14:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1199,7 +1214,7 @@
    "host": "docs-ledger-us.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-20 10:56:00",
-   "last_seen": "2026-12-20 10:56:00",
+   "last_seen": "2026-12-20 13:22:05",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -5839,6 +5854,21 @@
    "verified": true
   },
   {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://rbcroyalbank.vercel.app/",
+   "first_seen": "2026-12-20 12:12:09",
+   "host": "rbcroyalbank.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-20 12:12:09",
+   "source_feed": "OpenPhish",
+   "verified": false
+  },
+  {
    "brand": "Phantom",
    "category": "phishing",
    "corroboration_count": 0,
@@ -5998,8 +6028,8 @@
    "first_seen": "2026-12-19 12:11:53",
    "host": "secure.smartelektronik.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-20 13:10:28",
-   "last_seen": "2026-12-20 13:10:28",
+   "last_checked": "2026-12-20 14:10:18",
+   "last_seen": "2026-12-20 14:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6654,6 +6684,21 @@
    "corroboration_count": 2,
    "crypto": true,
    "dns_reason": "platform_tenant",
+   "evidence_url": "https://support-wallet-ledger-live-login-cd-five.vercel.app/ledger%20form/verify.html/",
+   "first_seen": "2026-12-20 12:12:09",
+   "host": "support-wallet-ledger-live-login-cd-five.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-20 12:12:09",
+   "source_feed": "OpenPhish",
+   "verified": false
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
    "evidence_url": "https://support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html",
    "first_seen": "2026-12-12 12:21:18",
    "host": "support-wallet-ledger-live-login-cd-lyart.vercel.app",
@@ -6673,8 +6718,8 @@
    "first_seen": "2026-12-18 12:12:21",
    "host": "support-wallet-ledger-live-logincdn.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-20 13:10:14",
-   "last_seen": "2026-12-20 13:10:14",
+   "last_checked": "2026-12-20 14:10:18",
+   "last_seen": "2026-12-20 14:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
