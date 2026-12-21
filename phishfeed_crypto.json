@@ -1,8 +1,23 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 513,
- "generated_at": "2026-12-21T12:16:18Z",
+ "count": 516,
+ "generated_at": "2026-12-21T13:16:44Z",
  "hosts": [
+  {
+   "brand": "Coinbase",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": null,
+   "evidence_url": "http://185.230.55.145/",
+   "first_seen": "2026-12-20 12:12:09",
+   "host": "185.230.55.145",
+   "hosting_platform": "Other",
+   "last_checked": "2026-12-21 10:14:40",
+   "last_seen": "2026-12-21 12:12:28",
+   "source_feed": "PhishStats",
+   "verified": true
+  },
   {
    "brand": "Binance",
    "category": "phishing",
@@ -223,8 +238,8 @@
    "first_seen": "2026-12-14 12:22:11",
    "host": "ask-leggerlogin-usa.weebly.com",
    "hosting_platform": "Weebly",
-   "last_checked": "2026-12-21 12:10:24",
-   "last_seen": "2026-12-21 12:12:27",
+   "last_checked": "2026-12-21 13:10:30",
+   "last_seen": "2026-12-21 13:10:30",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -958,8 +973,8 @@
    "first_seen": "2026-11-17 12:11:15",
    "host": "cryptocomultlogin.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-21 12:10:16",
-   "last_seen": "2026-12-21 12:10:16",
+   "last_checked": "2026-12-21 13:10:22",
+   "last_seen": "2026-12-21 13:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -4123,8 +4138,8 @@
    "first_seen": "2026-09-20 11:14:25",
    "host": "ledgerwalleet.webador.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-21 12:10:16",
-   "last_seen": "2026-12-21 12:10:16",
+   "last_checked": "2026-12-21 13:10:22",
+   "last_seen": "2026-12-21 13:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6013,8 +6028,8 @@
    "first_seen": "2026-12-19 12:11:53",
    "host": "secure.smartelektronik.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-21 12:10:16",
-   "last_seen": "2026-12-21 12:10:16",
+   "last_checked": "2026-12-21 13:10:22",
+   "last_seen": "2026-12-21 13:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6379,6 +6394,21 @@
    "verified": true
   },
   {
+   "brand": "Trezor",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://start-faq-trezr.pages.dev/robots.txt",
+   "first_seen": "2026-12-20 12:12:09",
+   "host": "start-faq-trezr.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-21 11:00:21",
+   "last_seen": "2026-12-21 12:12:28",
+   "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
    "brand": "Ledger",
    "category": "phishing",
    "corroboration_count": 1,
@@ -6661,7 +6691,7 @@
    "last_checked": "2026-12-21 04:32:48",
    "last_seen": "2026-12-21 12:12:28",
    "source_feed": "OpenPhish",
-   "verified": false
+   "verified": true
   },
   {
    "brand": "Ledger",
@@ -6688,8 +6718,8 @@
    "first_seen": "2026-12-18 12:12:21",
    "host": "support-wallet-ledger-live-logincdn.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-21 12:10:16",
-   "last_seen": "2026-12-21 12:12:27",
+   "last_checked": "2026-12-21 13:10:22",
+   "last_seen": "2026-12-21 13:10:22",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -6735,6 +6765,21 @@
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-21 10:52:44",
    "last_seen": "2026-12-21 10:52:44",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://task-ledgr-start-comm.pages.dev/",
+   "first_seen": "2026-08-13 20:32:02",
+   "host": "task-ledgr-start-comm.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-21 10:50:37",
+   "last_seen": "2026-12-21 12:22:04",
    "source_feed": "ct_monitor",
    "verified": true
   },
