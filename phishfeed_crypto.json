@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 547,
- "generated_at": "2026-12-27T12:16:19Z",
+ "count": 548,
+ "generated_at": "2026-12-27T13:16:18Z",
  "hosts": [
   {
    "brand": "Ledger",
@@ -1228,8 +1228,8 @@
    "first_seen": "2026-10-09 18:10:04",
    "host": "data-hoalac-member.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-26 06:30:23",
-   "last_seen": "2026-12-26 06:30:23",
+   "last_checked": "2026-12-27 12:33:10",
+   "last_seen": "2026-12-27 12:33:10",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -1618,8 +1618,8 @@
    "first_seen": "2026-11-23 14:21:31",
    "host": "edger.live",
    "hosting_platform": null,
-   "last_checked": "2026-12-26 06:30:50",
-   "last_seen": "2026-12-26 06:30:50",
+   "last_checked": "2026-12-27 12:34:52",
+   "last_seen": "2026-12-27 12:34:52",
    "source_feed": "dormant_watcher",
    "verified": true
   },
@@ -1933,8 +1933,8 @@
    "first_seen": "2026-12-12 12:21:18",
    "host": "exodusextensioncom.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-27 12:10:15",
-   "last_seen": "2026-12-27 12:10:15",
+   "last_checked": "2026-12-27 13:10:15",
+   "last_seen": "2026-12-27 13:10:15",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -2383,8 +2383,8 @@
    "first_seen": "2026-12-25 12:10:55",
    "host": "help-ledger-live-login-wallet-suppo-two.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-27 12:10:15",
-   "last_seen": "2026-12-27 12:10:15",
+   "last_checked": "2026-12-27 13:10:15",
+   "last_seen": "2026-12-27 13:10:15",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -5368,8 +5368,8 @@
    "first_seen": "2026-12-25 12:10:55",
    "host": "man0e1.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-27 12:10:15",
-   "last_seen": "2026-12-27 12:10:15",
+   "last_checked": "2026-12-27 13:10:15",
+   "last_seen": "2026-12-27 13:10:15",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6178,8 +6178,8 @@
    "first_seen": "2026-12-20 12:12:09",
    "host": "rbcroyalbank.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-27 12:10:15",
-   "last_seen": "2026-12-27 12:10:15",
+   "last_checked": "2026-12-27 13:10:15",
+   "last_seen": "2026-12-27 13:10:15",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -7138,8 +7138,8 @@
    "first_seen": "2026-12-12 12:21:18",
    "host": "support-wallet-ledger-live-login-cd-lyart.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-27 12:10:15",
-   "last_seen": "2026-12-27 12:10:15",
+   "last_checked": "2026-12-27 13:10:15",
+   "last_seen": "2026-12-27 13:10:15",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -7153,8 +7153,8 @@
    "first_seen": "2026-12-18 12:12:21",
    "host": "support-wallet-ledger-live-logincdn.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-27 12:10:15",
-   "last_seen": "2026-12-27 12:10:15",
+   "last_checked": "2026-12-27 13:10:15",
+   "last_seen": "2026-12-27 13:10:15",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -7862,6 +7862,21 @@
    "last_seen": "2026-12-27 10:08:30",
    "source_feed": "OpenPhish",
    "verified": false
+  },
+  {
+   "brand": "SafePal",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://web-safepalwallet.pages.dev/",
+   "first_seen": "2026-08-31 04:54:02",
+   "host": "web-safepalwallet.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-27 10:50:03",
+   "last_seen": "2026-12-27 12:22:07",
+   "source_feed": "ct_monitor",
+   "verified": true
   },
   {
    "brand": "Uniswap",
