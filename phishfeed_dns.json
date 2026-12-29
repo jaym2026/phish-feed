@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
  "count": 521,
- "generated_at": "2026-12-29T17:16:38Z",
+ "generated_at": "2026-12-29T18:16:48Z",
  "hosts": [
   {
    "brand": "Instagram",
@@ -283,8 +283,8 @@
    "first_seen": "2026-08-27 11:16:43",
    "host": "aesthetic-licorice-00b850.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -448,8 +448,8 @@
    "first_seen": "2026-12-28 12:09:27",
    "host": "app-instaigram.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -508,8 +508,8 @@
    "first_seen": "2026-12-14 12:22:11",
    "host": "appsupportledger-live-logincdnus.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -658,8 +658,8 @@
    "first_seen": "2026-12-27 12:08:19",
    "host": "audwpdsa.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -923,21 +923,6 @@
    "verified": true
   },
   {
-   "brand": "Meta",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": false,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://bohk98ottohc1.github.io/gh-z5h8mq4lf",
-   "first_seen": "2026-12-25 12:10:55",
-   "host": "bohk98ottohc1.github.io",
-   "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-29 16:54:32",
-   "last_seen": "2026-12-29 16:54:32",
-   "source_feed": "OpenPhish",
-   "verified": true
-  },
-  {
    "brand": "Other",
    "category": "phishing",
    "corroboration_count": 2,
@@ -1010,6 +995,21 @@
    "last_checked": "2026-12-29 10:52:26",
    "last_seen": "2026-12-29 10:52:26",
    "source_feed": "Mastodon (phish)",
+   "verified": true
+  },
+  {
+   "brand": "Bybit",
+   "category": "phishing",
+   "corroboration_count": 2,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://bybit-beta.vercel.app/",
+   "first_seen": "2026-12-29 12:08:16",
+   "host": "bybit-beta.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
+   "source_feed": "OpenPhish",
    "verified": true
   },
   {
@@ -4521,8 +4521,8 @@
    "first_seen": "2026-12-26 12:07:51",
    "host": "lucmartin617-cpu.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -4941,8 +4941,8 @@
    "first_seen": "2026-09-27 11:14:52",
    "host": "muet-confessions.eastasia.cloudapp.azure.com",
    "hosting_platform": "Microsoft Azure",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5181,8 +5181,8 @@
    "first_seen": "2026-09-05 02:18:26",
    "host": "officedesignappl0auth-1316860111.cos.na-ashburn.myqcloud.com",
    "hosting_platform": "Tencent Cloud COS",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "Mastodon (phish)",
    "verified": true
   },
@@ -5406,8 +5406,8 @@
    "first_seen": "2026-12-27 12:08:19",
    "host": "postalservlce02.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6366,8 +6366,8 @@
    "first_seen": "2026-08-08 12:35:29",
    "host": "skg019403.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7056,8 +7056,8 @@
    "first_seen": "2026-12-26 09:22:04",
    "host": "trustwallet.com-acc.cc",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7071,8 +7071,8 @@
    "first_seen": "2026-12-26 09:22:04",
    "host": "trustwallet.com-security.vip",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -7086,8 +7086,8 @@
    "first_seen": "2026-12-24 14:54:10",
    "host": "trustwallet.com-token.cc",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-29 17:10:30",
-   "last_seen": "2026-12-29 17:10:30",
+   "last_checked": "2026-12-29 18:10:22",
+   "last_seen": "2026-12-29 18:10:22",
    "source_feed": "ct_monitor",
    "verified": true
   },
