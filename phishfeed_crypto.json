@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 517,
- "generated_at": "2026-12-30T18:16:22Z",
+ "count": 510,
+ "generated_at": "2026-12-30T19:16:20Z",
  "hosts": [
   {
    "brand": "Coinbase",
@@ -208,8 +208,8 @@
    "first_seen": "2026-07-09 18:03:52",
    "host": "atrix-account-intelligence.pages.dev",
    "hosting_platform": "Cloudflare Pages",
-   "last_checked": "2026-12-29 12:31:18",
-   "last_seen": "2026-12-29 12:31:18",
+   "last_checked": "2026-12-30 18:37:49",
+   "last_seen": "2026-12-30 18:37:49",
    "source_feed": "urlscan_hunter",
    "verified": true
   },
@@ -317,51 +317,6 @@
    "last_seen": "2026-12-30 10:49:52",
    "source_feed": "OpenPhish",
    "verified": true
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/",
-   "first_seen": "2026-12-29 12:08:16",
-   "host": "battery-ledger-live-login-cdn-us-ch-nine.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "phishunt",
-   "verified": false
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/",
-   "first_seen": "2026-12-29 12:08:16",
-   "host": "battery-support-ledger-livelogin-e7-mu.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "phishunt",
-   "verified": false
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/",
-   "first_seen": "2026-12-28 12:09:27",
-   "host": "battery-support-ledger-livelogin-e7.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "OpenPhish",
-   "verified": false
   },
   {
    "brand": "Trezor",
@@ -541,21 +496,6 @@
    "last_checked": "2026-12-30 10:47:01",
    "last_seen": "2026-12-30 10:47:01",
    "source_feed": "ct_monitor",
-   "verified": true
-  },
-  {
-   "brand": "Bybit",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://bybit-beta.vercel.app/",
-   "first_seen": "2026-12-29 12:08:16",
-   "host": "bybit-beta.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "OpenPhish",
    "verified": true
   },
   {
@@ -1506,21 +1446,6 @@
   {
    "brand": "Ledger",
    "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://e7-ledger-livelogin-battery-support.vercel.app/ledger%20form/",
-   "first_seen": "2026-12-28 12:09:26",
-   "host": "e7-ledger-livelogin-battery-support.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "OpenPhish",
-   "verified": false
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "young_domain",
@@ -2226,21 +2151,6 @@
   {
    "brand": "Ledger",
    "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://hardware-wallete7-ledger-live-login.vercel.app/ledger%20form/",
-   "first_seen": "2026-12-28 12:09:27",
-   "host": "hardware-wallete7-ledger-live-login.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "OpenPhish",
-   "verified": false
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "root_kit",
@@ -2402,21 +2312,6 @@
    "last_seen": "2026-12-30 10:50:54",
    "source_feed": "ct_monitor",
    "verified": true
-  },
-  {
-   "brand": "Ledger",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": true,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://helpdesk-ledger-live-logincdn-us.vercel.app/ledger%20form/",
-   "first_seen": "2026-12-29 12:08:16",
-   "host": "helpdesk-ledger-live-logincdn-us.vercel.app",
-   "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
-   "source_feed": "phishunt",
-   "verified": false
   },
   {
    "brand": "Ledger",
@@ -5593,8 +5488,8 @@
    "first_seen": "2026-10-10 11:16:08",
    "host": "pay-network.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
+   "last_checked": "2026-12-30 19:10:48",
+   "last_seen": "2026-12-30 19:10:48",
    "source_feed": "PhishTank",
    "verified": false
   },
@@ -6943,8 +6838,8 @@
    "first_seen": "2026-12-19 12:11:53",
    "host": "trust-wallet-eligibility.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 18:10:17",
-   "last_seen": "2026-12-30 18:10:17",
+   "last_checked": "2026-12-30 19:10:48",
+   "last_seen": "2026-12-30 19:10:48",
    "source_feed": "phishunt",
    "verified": true
   },
