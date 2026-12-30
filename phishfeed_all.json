@@ -1,7 +1,7 @@
 {
  "contact": "https://github.com/jaym2026/phish-feed/issues",
- "count": 1774,
- "generated_at": "2026-12-30T11:16:21Z",
+ "count": 1785,
+ "generated_at": "2026-12-30T12:16:34Z",
  "hosts": [
   {
    "brand": "Instagram",
@@ -74,7 +74,7 @@
    "host": "148.135.106.233",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:23:57",
-   "last_seen": "2026-12-30 10:23:57",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -798,7 +798,7 @@
    "host": "adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 04:34:53",
-   "last_seen": "2026-12-30 04:34:53",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -842,8 +842,8 @@
    "first_seen": "2026-08-27 11:16:43",
    "host": "aesthetic-licorice-00b850.netlify.app",
    "hosting_platform": "Netlify",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1143,7 +1143,7 @@
    "host": "all-music-spotify-vnzx.netlify.app",
    "hosting_platform": "Netlify",
    "last_checked": "2026-12-30 04:38:35",
-   "last_seen": "2026-12-30 04:38:35",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -1248,7 +1248,7 @@
    "host": "amazon-section-opal.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:42",
-   "last_seen": "2026-12-30 10:51:42",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -1532,8 +1532,8 @@
    "first_seen": "2026-12-28 12:09:27",
    "host": "app-instaigram.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -1853,6 +1853,21 @@
    "verified": false
   },
   {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://aryansinghrajput060-pixel.github.io/my-first-websites/",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "aryansinghrajput060-pixel.github.io",
+   "hosting_platform": "GitHub Pages",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
+   "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
    "brand": "Ledger",
    "category": "phishing",
    "corroboration_count": 0,
@@ -1923,7 +1938,7 @@
    "host": "atlanticwebsite-99bba.web.app",
    "hosting_platform": "Firebase",
    "last_checked": "2026-12-30 10:53:00",
-   "last_seen": "2026-12-30 10:53:00",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -1970,21 +1985,6 @@
    "last_checked": "2026-12-30 10:27:37",
    "last_seen": "2026-12-30 10:27:37",
    "source_feed": "ct_monitor",
-   "verified": true
-  },
-  {
-   "brand": "Roblox",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": false,
-   "dns_reason": "platform_tenant",
-   "evidence_url": "https://audwpdsa.github.io/real-rob",
-   "first_seen": "2026-12-27 12:08:19",
-   "host": "audwpdsa.github.io",
-   "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
-   "source_feed": "OpenPhish",
    "verified": true
   },
   {
@@ -2177,8 +2177,8 @@
    "first_seen": "2026-11-24 12:11:19",
    "host": "autodiscover.icloudservice.nl",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -2408,6 +2408,21 @@
    "verified": true
   },
   {
+   "brand": "Bank of America Corporation",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://bank-of-americaac.vercel.app/login?callbackUrl=%2F",
+   "first_seen": "2026-12-30 12:10:19",
+   "host": "bank-of-americaac.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:19",
+   "source_feed": "PhishTank",
+   "verified": true
+  },
+  {
    "brand": null,
    "category": "phishing",
    "corroboration_count": 0,
@@ -2477,8 +2492,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "battery-ledger-live-login-cdn-us-ch-nine.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -2492,8 +2507,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "battery-support-ledger-livelogin-e7-mu.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -2507,8 +2522,8 @@
    "first_seen": "2026-12-28 12:09:27",
    "host": "battery-support-ledger-livelogin-e7.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -2673,7 +2688,7 @@
    "host": "beta-instagram.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:30:56",
-   "last_seen": "2026-12-30 10:30:56",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -3137,8 +3152,8 @@
    "first_seen": "2026-11-24 12:11:18",
    "host": "bnpp.verifcv.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -3467,8 +3482,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "bybit-beta.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -4232,8 +4247,8 @@
    "first_seen": "2026-07-08 12:00:28",
    "host": "clients.devtux.com",
    "hosting_platform": null,
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "Mastodon (phish)",
    "verified": true
   },
@@ -4488,7 +4503,7 @@
    "host": "coinbase-beryl.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:25",
-   "last_seen": "2026-12-30 10:52:25",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -4503,7 +4518,7 @@
    "host": "coinbase-connetct.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:39:08",
-   "last_seen": "2026-12-30 10:39:08",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "PhishTank",
    "verified": false
   },
@@ -4533,7 +4548,7 @@
    "host": "coinbase-supportdesk.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:49",
-   "last_seen": "2026-12-30 10:51:49",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -4548,7 +4563,7 @@
    "host": "coinbases-support.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:16",
-   "last_seen": "2026-12-30 10:52:16",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -4563,7 +4578,7 @@
    "host": "coinbaseupdate.weebly.com",
    "hosting_platform": "Weebly",
    "last_checked": "2026-12-30 10:52:42",
-   "last_seen": "2026-12-30 10:52:42",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -4578,7 +4593,7 @@
    "host": "coinbasewalletsupport.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:45:44",
-   "last_seen": "2026-12-30 10:45:44",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -4818,7 +4833,7 @@
    "host": "connect-trezorr-io-start-us.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-30 10:10:52",
-   "last_seen": "2026-12-30 10:10:52",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -5312,8 +5327,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "customerarea-aruba-it-start.foofilm.hu",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -5601,8 +5616,8 @@
    "first_seen": "2026-10-25 11:53:40",
    "host": "databaseserver-sigma.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -6321,8 +6336,8 @@
    "first_seen": "2026-12-27 12:08:19",
    "host": "divinitynails.es",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6482,13 +6497,13 @@
    "corroboration_count": 1,
    "crypto": false,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://dominio-servi2.wasmer.app/wE5cT6XdQzZoEjOM6",
+   "evidence_url": "https://dominio-servi2.wasmer.app/",
    "first_seen": "2026-12-19 12:11:52",
    "host": "dominio-servi2.wasmer.app",
    "hosting_platform": "Wasmer",
    "last_checked": "2026-12-30 10:17:48",
-   "last_seen": "2026-12-30 10:17:48",
-   "source_feed": "OpenPhish",
+   "last_seen": "2026-12-30 12:10:19",
+   "source_feed": "PhishTank",
    "verified": true
   },
   {
@@ -6727,7 +6742,7 @@
    "host": "dropbox.rev.it",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 09:51:21",
-   "last_seen": "2026-12-30 09:51:21",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -6906,8 +6921,8 @@
    "first_seen": "2026-12-28 12:09:26",
    "host": "e7-ledger-livelogin-battery-support.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -6967,7 +6982,7 @@
    "host": "ebay-seller-center-managedpayments.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-29 18:32:17",
-   "last_seen": "2026-12-29 18:32:17",
+   "last_seen": "2026-12-30 12:10:13",
    "source_feed": "payload_hunter",
    "verified": true
   },
@@ -6982,7 +6997,7 @@
    "host": "ebay.zco.mx",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:37:00",
-   "last_seen": "2026-12-30 10:37:00",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7134,6 +7149,21 @@
    "last_checked": "2026-12-30 06:32:14",
    "last_seen": "2026-12-30 06:32:14",
    "source_feed": "urlscan_hunter",
+   "verified": true
+  },
+  {
+   "brand": "Microsoft",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ejibaby.cmk.ata.temporary.site/",
+   "first_seen": "2026-12-30 12:10:19",
+   "host": "ejibaby.cmk.ata.temporary.site",
+   "hosting_platform": "Temporary.site",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:19",
+   "source_feed": "PhishTank",
    "verified": true
   },
   {
@@ -7612,7 +7642,7 @@
    "host": "europetranslations.net",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 09:51:59",
-   "last_seen": "2026-12-30 09:51:59",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -7837,7 +7867,7 @@
    "host": "facebook-2-0-dun.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:31:36",
-   "last_seen": "2026-12-30 10:31:36",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -7852,7 +7882,7 @@
    "host": "facebook-check.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:16",
-   "last_seen": "2026-12-30 10:52:16",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7882,7 +7912,7 @@
    "host": "facebook-eight-orcin.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7912,7 +7942,7 @@
    "host": "facebook-seven-xi.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:49",
-   "last_seen": "2026-12-30 10:51:49",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -7942,7 +7972,7 @@
    "host": "facebook-six-delta.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:42",
-   "last_seen": "2026-12-30 10:51:42",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -7957,7 +7987,7 @@
    "host": "facebook-theta.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:31",
-   "last_seen": "2026-12-30 10:51:31",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -7971,8 +8001,8 @@
    "first_seen": "2026-12-11 12:18:00",
    "host": "facebook-three-xi.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -7987,7 +8017,7 @@
    "host": "facebookctf.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:49",
-   "last_seen": "2026-12-30 10:51:49",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -8019,6 +8049,21 @@
    "last_checked": "2026-12-30 10:36:16",
    "last_seen": "2026-12-30 10:36:16",
    "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://family-ledger-19b.pages.dev/",
+   "first_seen": "2026-12-30 07:22:04",
+   "host": "family-ledger-19b.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-30 10:40:12",
+   "last_seen": "2026-12-30 10:40:12",
+   "source_feed": "ct_monitor",
    "verified": true
   },
   {
@@ -8121,8 +8166,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "fedextrackinc.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -8167,7 +8212,7 @@
    "host": "ficohsa-nuevo.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:16",
-   "last_seen": "2026-12-30 10:52:16",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -8182,7 +8227,7 @@
    "host": "ficohsahnseguro.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "PhishTank",
    "verified": false
   },
@@ -8692,7 +8737,7 @@
    "host": "freefirebetaxkipasvip.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:42",
-   "last_seen": "2026-12-30 10:51:42",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -9146,7 +9191,7 @@
    "host": "gpcgolfplans.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 09:35:46",
-   "last_seen": "2026-12-30 09:35:46",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -9160,8 +9205,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "greenval-portal.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -9260,6 +9305,21 @@
    "category": "phishing",
    "corroboration_count": 0,
    "crypto": false,
+   "dns_reason": null,
+   "evidence_url": "https://halalhopper.com/mikprostlle/veroElionMsk.html",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "halalhopper.com",
+   "hosting_platform": "Other",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
+   "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
    "dns_reason": "young_domain",
    "evidence_url": "https://hanafos.store/ju/kroct.html",
    "first_seen": "2026-12-24 12:13:40",
@@ -9267,6 +9327,21 @@
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 09:53:06",
    "last_seen": "2026-12-30 09:53:06",
+   "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "root_kit",
+   "evidence_url": "https://hangikredin.com.mavisancak.co/",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "hangikredin.com.mavisancak.co",
+   "hosting_platform": "Other",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -9355,8 +9430,8 @@
    "first_seen": "2026-12-28 12:09:27",
    "host": "hardware-wallete7-ledger-live-login.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -9626,7 +9701,7 @@
    "host": "help-ledger-live-login-wallet-suppo-two.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:25",
-   "last_seen": "2026-12-30 10:52:25",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -9641,7 +9716,7 @@
    "host": "help-ledger-live-loginwallet-suppor.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:16",
-   "last_seen": "2026-12-30 10:52:16",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -9715,8 +9790,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "helpdesk-ledger-live-logincdn-us.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -9956,7 +10031,7 @@
    "host": "home-suite-trezor-io.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-30 10:33:13",
-   "last_seen": "2026-12-30 10:33:13",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -10001,7 +10076,7 @@
    "host": "hotmail-two.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:19",
-   "last_seen": "2026-12-30 10:51:19",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -10300,8 +10375,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "info-vdtp.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10376,7 +10451,7 @@
    "host": "instagram-account-verify.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:48:14",
-   "last_seen": "2026-12-30 10:48:14",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10391,7 +10466,7 @@
    "host": "instagram-frontpage.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:50:42",
-   "last_seen": "2026-12-30 10:50:42",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -10406,7 +10481,7 @@
    "host": "instagram-groupe-invite.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:45:44",
-   "last_seen": "2026-12-30 10:45:44",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10436,7 +10511,7 @@
    "host": "instagram-login-pi-seven.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10446,12 +10521,12 @@
    "corroboration_count": 2,
    "crypto": false,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://instagram-new-version.vercel.app/demo-login",
+   "evidence_url": "https://instagram-new-version.vercel.app/",
    "first_seen": "2026-09-22 11:14:33",
    "host": "instagram-new-version.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:25",
-   "last_seen": "2026-12-30 10:52:25",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10466,7 +10541,7 @@
    "host": "instagram-teal.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -10481,7 +10556,7 @@
    "host": "instagram-three-xi.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:48:34",
-   "last_seen": "2026-12-30 10:48:34",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -10541,7 +10616,7 @@
    "host": "instagram5.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:42",
-   "last_seen": "2026-12-30 10:51:42",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10556,7 +10631,7 @@
    "host": "instagramhelps.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:42",
-   "last_seen": "2026-12-30 10:51:42",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -10571,7 +10646,7 @@
    "host": "instagramloginsignup.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:05",
-   "last_seen": "2026-12-30 10:51:05",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -10736,7 +10811,7 @@
    "host": "io-trezostarts.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-30 10:45:22",
-   "last_seen": "2026-12-30 10:45:22",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -10873,6 +10948,21 @@
    "last_checked": "2026-12-30 10:52:25",
    "last_seen": "2026-12-30 10:52:25",
    "source_feed": "Mastodon (phish)",
+   "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://itauuy.vercel.app",
+   "first_seen": "2026-12-30 12:10:19",
+   "host": "itauuy.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:19",
+   "source_feed": "PhishTank",
    "verified": true
   },
   {
@@ -11291,7 +11381,7 @@
    "host": "kabum-beta.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:49",
-   "last_seen": "2026-12-30 10:51:49",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -11621,7 +11711,7 @@
    "host": "kucoin-referral-code-pt.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:39:34",
-   "last_seen": "2026-12-30 10:39:34",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -11651,7 +11741,7 @@
    "host": "lafisebancanettcr.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:42:14",
-   "last_seen": "2026-12-30 10:42:14",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -11845,8 +11935,8 @@
    "first_seen": "2026-10-21 11:51:04",
    "host": "leanl-rosy.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -12521,7 +12611,7 @@
    "host": "ledger-live-login-web.square.site",
    "hosting_platform": "Square",
    "last_checked": "2026-12-30 09:33:13",
-   "last_seen": "2026-12-30 09:33:13",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -13811,7 +13901,7 @@
    "host": "ledzer-live.square.site",
    "hosting_platform": "Square",
    "last_checked": "2026-12-30 10:37:13",
-   "last_seen": "2026-12-30 10:37:13",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -14201,7 +14291,7 @@
    "host": "localauthoritymethod.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:07:13",
-   "last_seen": "2026-12-30 10:07:13",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -14441,7 +14531,7 @@
    "host": "login-natura.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:16",
-   "last_seen": "2026-12-30 10:52:16",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -14456,7 +14546,7 @@
    "host": "login-page-instagram.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:50:33",
-   "last_seen": "2026-12-30 10:50:33",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -14501,7 +14591,7 @@
    "host": "login.m-microsoft.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:00:00",
-   "last_seen": "2026-12-30 10:00:00",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -14646,21 +14736,6 @@
    "corroboration_count": 2,
    "crypto": false,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://lucmartin617-cpu.github.io/roblox-link-",
-   "first_seen": "2026-12-26 12:07:51",
-   "host": "lucmartin617-cpu.github.io",
-   "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-30 04:48:01",
-   "last_seen": "2026-12-30 04:48:01",
-   "source_feed": "OpenPhish",
-   "verified": true
-  },
-  {
-   "brand": "Roblox",
-   "category": "phishing",
-   "corroboration_count": 2,
-   "crypto": false,
-   "dns_reason": "platform_tenant",
    "evidence_url": "http://luxury-gecko-1e7ffa.netlify.app/",
    "first_seen": "2026-11-13 12:16:31",
    "host": "luxury-gecko-1e7ffa.netlify.app",
@@ -14741,7 +14816,7 @@
    "host": "macpreviewonwelsfairdelvisefred.s3.us-central-1.ionoscloud.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 04:38:35",
-   "last_seen": "2026-12-30 04:38:35",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -14875,8 +14950,8 @@
    "first_seen": "2026-11-24 12:11:19",
    "host": "mail03.icloudservice.nl",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -14890,8 +14965,8 @@
    "first_seen": "2026-11-24 12:11:19",
    "host": "mail04.icloudservice.nl",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -15266,7 +15341,7 @@
    "host": "metamask-web.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:18",
-   "last_seen": "2026-12-30 10:51:18",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -15431,7 +15506,7 @@
    "host": "microsoft0117.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:50:33",
-   "last_seen": "2026-12-30 10:50:33",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -15956,7 +16031,7 @@
    "host": "mrsatya00.github.io",
    "hosting_platform": "GitHub Pages",
    "last_checked": "2026-12-30 04:50:43",
-   "last_seen": "2026-12-30 04:50:43",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -16045,8 +16120,8 @@
    "first_seen": "2026-09-27 11:14:52",
    "host": "muet-confessions.eastasia.cloudapp.azure.com",
    "hosting_platform": "Microsoft Azure",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -16091,7 +16166,7 @@
    "host": "my-coinbase.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:58",
-   "last_seen": "2026-12-30 10:51:58",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16181,7 +16256,7 @@
    "host": "myhermesagent.duckdns.org",
    "hosting_platform": "Duck DNS",
    "last_checked": "2026-12-30 09:55:52",
-   "last_seen": "2026-12-30 09:55:52",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -16405,8 +16480,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "nenadic.net",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -16466,7 +16541,7 @@
    "host": "netflix-app-u4o2.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:47:24",
-   "last_seen": "2026-12-30 10:47:24",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16496,7 +16571,7 @@
    "host": "netflix-clown-blush.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:47:39",
-   "last_seen": "2026-12-30 10:47:39",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16511,7 +16586,7 @@
    "host": "netflix-coral-zeta.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:58",
-   "last_seen": "2026-12-30 10:51:58",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -16526,7 +16601,7 @@
    "host": "netflix-dev.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:58",
-   "last_seen": "2026-12-30 10:51:58",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -16556,7 +16631,7 @@
    "host": "netflix-homepage-pi.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:25",
-   "last_seen": "2026-12-30 10:52:25",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16601,7 +16676,7 @@
    "host": "netflix-web-site-three.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:46:36",
-   "last_seen": "2026-12-30 04:46:36",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16616,7 +16691,7 @@
    "host": "netflixbymanoj.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:50:42",
-   "last_seen": "2026-12-30 10:50:42",
+   "last_seen": "2026-12-30 12:10:13",
    "source_feed": "PhishTank",
    "verified": false
   },
@@ -16631,7 +16706,7 @@
    "host": "netflixcasa.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:47:09",
-   "last_seen": "2026-12-30 10:47:09",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16661,7 +16736,7 @@
    "host": "netflixgpt-sigma.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:50:00",
-   "last_seen": "2026-12-30 10:50:00",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16766,7 +16841,7 @@
    "host": "new-netflix-eight.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:48:45",
-   "last_seen": "2026-12-30 10:48:45",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -16843,6 +16918,21 @@
    "last_checked": "2026-12-30 10:45:14",
    "last_seen": "2026-12-30 10:45:14",
    "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ngovanquytruong-bot.github.io/gh-wq8m2xk7p",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "ngovanquytruong-bot.github.io",
+   "hosting_platform": "GitHub Pages",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
+   "source_feed": "OpenPhish",
    "verified": true
   },
   {
@@ -17156,7 +17246,7 @@
    "host": "nz-free-fire-panel.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:49:52",
-   "last_seen": "2026-12-30 10:49:52",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -17191,6 +17281,21 @@
    "verified": true
   },
   {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://office-ledger-portal.pages.dev/",
+   "first_seen": "2026-12-30 07:06:05",
+   "host": "office-ledger-portal.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-30 10:40:11",
+   "last_seen": "2026-12-30 10:40:11",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
    "brand": "Other",
    "category": "phishing",
    "corroboration_count": 0,
@@ -17215,8 +17320,8 @@
    "first_seen": "2026-09-05 02:18:26",
    "host": "officedesignappl0auth-1316860111.cos.na-ashburn.myqcloud.com",
    "hosting_platform": "Tencent Cloud COS",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "Mastodon (phish)",
    "verified": true
   },
@@ -17846,7 +17951,7 @@
    "host": "openseavxr.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:50:15",
-   "last_seen": "2026-12-30 10:50:15",
+   "last_seen": "2026-12-30 12:10:13",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -17981,7 +18086,7 @@
    "host": "orientethanol.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:22:38",
-   "last_seen": "2026-12-30 10:22:38",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -18191,7 +18296,7 @@
    "host": "page-instagram.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:19",
-   "last_seen": "2026-12-30 10:51:19",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -18236,7 +18341,7 @@
    "host": "pagina-inicial-instagram-anesoledar.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:05",
-   "last_seen": "2026-12-30 10:51:05",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -18251,7 +18356,7 @@
    "host": "pagina-inicial-instagram.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:58",
-   "last_seen": "2026-12-30 10:51:58",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -18266,7 +18371,7 @@
    "host": "painel-capacidade-nu.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:05",
-   "last_seen": "2026-12-30 10:51:05",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -18415,8 +18520,8 @@
    "first_seen": "2026-10-10 11:16:08",
    "host": "pay-network.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "PhishTank",
    "verified": false
   },
@@ -18591,6 +18696,21 @@
    "corroboration_count": 0,
    "crypto": true,
    "dns_reason": "platform_tenant",
+   "evidence_url": "https://phantom-popup.vercel.app/",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "phantom-popup.vercel.app",
+   "hosting_platform": "Vercel",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
+   "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Phantom",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
    "evidence_url": "https://phantom-site.pages.dev/",
    "first_seen": "2026-07-19 12:00:02",
    "host": "phantom-site.pages.dev",
@@ -18716,7 +18836,7 @@
    "host": "photos-instagram.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:43:35",
-   "last_seen": "2026-12-30 10:43:35",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -18955,8 +19075,8 @@
    "first_seen": "2026-12-27 12:08:19",
    "host": "postalservlce02.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -19151,7 +19271,7 @@
    "host": "prestamo-personal-enlineaa.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -19166,7 +19286,7 @@
    "host": "prestamo-santander-cliente.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:42:00",
-   "last_seen": "2026-12-30 10:42:00",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -19210,8 +19330,8 @@
    "first_seen": "2026-12-22 12:15:21",
    "host": "prime-gamma-eight.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -19316,7 +19436,7 @@
    "host": "produbancoprestahoy.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:39:52",
-   "last_seen": "2026-12-30 04:39:52",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -19406,7 +19526,7 @@
    "host": "projectfam5.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:49:16",
-   "last_seen": "2026-12-30 04:49:16",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -19901,7 +20021,7 @@
    "host": "recreate-instagrampage.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:48:33",
-   "last_seen": "2026-12-30 04:48:33",
+   "last_seen": "2026-12-30 12:10:13",
    "source_feed": "Mastodon (phish)",
    "verified": false
   },
@@ -20111,7 +20231,7 @@
    "host": "retirementnationwide.com",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:06:59",
-   "last_seen": "2026-12-30 10:06:59",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -20666,7 +20786,7 @@
    "host": "samplel-ks6yxvur5-instagramm.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:48:33",
-   "last_seen": "2026-12-30 04:48:33",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -20696,7 +20816,7 @@
    "host": "santander-dev-week.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:47:34",
-   "last_seen": "2026-12-30 04:47:34",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -20996,7 +21116,7 @@
    "host": "security-server-stat-3gou.bolt.host",
    "hosting_platform": "Bolt.new",
    "last_checked": "2026-12-30 10:35:39",
-   "last_seen": "2026-12-30 10:35:39",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "PhishTank",
    "verified": true
   },
@@ -21386,7 +21506,7 @@
    "host": "shamcash-mu.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -21685,8 +21805,8 @@
    "first_seen": "2026-08-08 12:35:29",
    "host": "skg019403.github.io",
    "hosting_platform": "GitHub Pages",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -22226,7 +22346,7 @@
    "host": "spotify-login-teal.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:48:21",
-   "last_seen": "2026-12-30 10:48:21",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -22379,8 +22499,8 @@
    "first_seen": "2026-09-08 11:14:35",
    "host": "stagesuccess.wpengine.com",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -22440,7 +22560,7 @@
    "host": "start-faq-trezr.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-30 10:42:08",
-   "last_seen": "2026-12-30 10:42:08",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -22830,7 +22950,7 @@
    "host": "support-coinbase-help.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:58",
-   "last_seen": "2026-12-30 10:51:58",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -22930,12 +23050,12 @@
    "corroboration_count": 2,
    "crypto": true,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://support-wallet-ledger-live-login-cd-five.vercel.app/ledger%20form/index.html",
+   "evidence_url": "https://support-wallet-ledger-live-login-cd-five.vercel.app/ledger%20form/verify.html/",
    "first_seen": "2026-12-20 12:12:09",
    "host": "support-wallet-ledger-live-login-cd-five.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:49",
-   "last_seen": "2026-12-30 10:51:49",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -22950,7 +23070,7 @@
    "host": "support-wallet-ledger-live-login-cd-lyart.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:25",
-   "last_seen": "2026-12-30 10:52:25",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -22960,12 +23080,12 @@
    "corroboration_count": 2,
    "crypto": true,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://support-wallet-ledger-live-logincdn.vercel.app/ledger%20form/verify.html",
+   "evidence_url": "https://support-wallet-ledger-live-logincdn.vercel.app/",
    "first_seen": "2026-12-18 12:12:21",
    "host": "support-wallet-ledger-live-logincdn.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:16",
-   "last_seen": "2026-12-30 10:52:16",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -23310,7 +23430,7 @@
    "host": "theamazon.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:07",
-   "last_seen": "2026-12-30 10:52:07",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -23670,7 +23790,7 @@
    "host": "trezorguide.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:49:44",
-   "last_seen": "2026-12-30 10:49:44",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -23759,8 +23879,8 @@
    "first_seen": "2026-12-19 12:11:53",
    "host": "trust-wallet-eligibility.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -23775,7 +23895,7 @@
    "host": "trust-wallet-omega.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:47:46",
-   "last_seen": "2026-12-30 10:47:46",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -23815,12 +23935,12 @@
    "corroboration_count": 2,
    "crypto": true,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://trustwallet-lime.vercel.app/onboarding",
+   "evidence_url": "http://trustwallet-lime.vercel.app/",
    "first_seen": "2026-12-07 12:11:53",
    "host": "trustwallet-lime.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:51:49",
-   "last_seen": "2026-12-30 10:51:49",
+   "last_seen": "2026-12-30 12:10:18",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -23834,8 +23954,8 @@
    "first_seen": "2026-12-26 09:22:04",
    "host": "trustwallet.com-acc.cc",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -23849,8 +23969,8 @@
    "first_seen": "2026-12-26 09:22:04",
    "host": "trustwallet.com-security.vip",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -23865,7 +23985,7 @@
    "host": "trustwallet.com-token.cc",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 09:41:43",
-   "last_seen": "2026-12-30 09:41:43",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "ct_monitor",
    "verified": true
   },
@@ -23880,7 +24000,7 @@
    "host": "trustwalletindia-beta.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:31:16",
-   "last_seen": "2026-12-30 10:31:16",
+   "last_seen": "2026-12-30 12:10:14",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -24270,7 +24390,7 @@
    "host": "v0-rebrand-to-coinbase.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:48:45",
-   "last_seen": "2026-12-30 10:48:45",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -24280,13 +24400,13 @@
    "corroboration_count": 2,
    "crypto": true,
    "dns_reason": "platform_tenant",
-   "evidence_url": "https://v0-trezor-suite-website.vercel.app/features",
+   "evidence_url": "https://v0-trezor-suite-website.vercel.app/support",
    "first_seen": "2026-10-26 11:56:19",
    "host": "v0-trezor-suite-website.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:52:25",
-   "last_seen": "2026-12-30 10:52:25",
-   "source_feed": "OpenPhish",
+   "last_seen": "2026-12-30 12:10:15",
+   "source_feed": "phishunt",
    "verified": false
   },
   {
@@ -25004,8 +25124,8 @@
    "first_seen": "2026-12-24 12:13:39",
    "host": "webmail-orpin.vercel.app",
    "hosting_platform": "Vercel",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -25049,8 +25169,8 @@
    "first_seen": "2026-11-24 12:11:19",
    "host": "webmail.icloudservice.nl",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:21",
+   "last_seen": "2026-12-30 12:10:21",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -25185,7 +25305,7 @@
    "host": "webpage-edge-start-trezo.pages.dev",
    "hosting_platform": "Cloudflare Pages",
    "last_checked": "2026-12-30 10:40:11",
-   "last_seen": "2026-12-30 10:40:11",
+   "last_seen": "2026-12-30 12:10:16",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -25320,7 +25440,7 @@
    "host": "whatsapp-adeline-amara-angelica.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 04:30:41",
-   "last_seen": "2026-12-30 04:30:41",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": false
   },
@@ -25365,7 +25485,7 @@
    "host": "whatsappo-ten.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:45:05",
-   "last_seen": "2026-12-30 10:45:05",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "phishunt",
    "verified": false
   },
@@ -25485,7 +25605,7 @@
    "host": "wrcube.vercel.app",
    "hosting_platform": "Vercel",
    "last_checked": "2026-12-30 10:46:34",
-   "last_seen": "2026-12-30 10:46:34",
+   "last_seen": "2026-12-30 12:10:17",
    "source_feed": "PhishTank",
    "verified": false
   },
@@ -25640,6 +25760,21 @@
    "verified": true
   },
   {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": null,
+   "evidence_url": "http://www.daftloginauth.com/signin/f75e5a0b08d53e9218d3908c490e3085/index.php",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "www.daftloginauth.com",
+   "hosting_platform": "Other",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
+   "source_feed": "PhishStats",
+   "verified": true
+  },
+  {
    "brand": "Adobe",
    "category": "phishing",
    "corroboration_count": 0,
@@ -25715,7 +25850,7 @@
    "verified": true
   },
   {
-   "brand": "SharePoint",
+   "brand": "Microsoft",
    "category": "phishing",
    "corroboration_count": 1,
    "crypto": false,
@@ -25725,7 +25860,7 @@
    "host": "www.ejibaby.cmk.ata.temporary.site",
    "hosting_platform": "Temporary.site",
    "last_checked": "2026-12-30 09:43:10",
-   "last_seen": "2026-12-30 09:43:10",
+   "last_seen": "2026-12-30 12:10:19",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -26073,8 +26208,8 @@
    "first_seen": "2026-12-29 12:08:16",
    "host": "www.roblox.com.in",
    "hosting_platform": "Other",
-   "last_checked": "2026-12-30 11:10:16",
-   "last_seen": "2026-12-30 11:10:16",
+   "last_checked": "2026-12-30 12:10:20",
+   "last_seen": "2026-12-30 12:10:20",
    "source_feed": "OpenPhish",
    "verified": true
   },
@@ -26364,6 +26499,21 @@
    "verified": true
   },
   {
+   "brand": "Ledger",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": true,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://xule-ledger.pages.dev/",
+   "first_seen": "2026-12-30 07:38:05",
+   "host": "xule-ledger.pages.dev",
+   "hosting_platform": "Cloudflare Pages",
+   "last_checked": "2026-12-30 10:40:11",
+   "last_seen": "2026-12-30 10:40:11",
+   "source_feed": "ct_monitor",
+   "verified": true
+  },
+  {
    "brand": null,
    "category": "phishing",
    "corroboration_count": 0,
@@ -26434,7 +26584,7 @@
    "host": "yahoo888.xyz",
    "hosting_platform": "Other",
    "last_checked": "2026-12-30 10:01:58",
-   "last_seen": "2026-12-30 10:01:58",
+   "last_seen": "2026-12-30 12:10:15",
    "source_feed": "phishunt",
    "verified": true
   },
@@ -26496,6 +26646,21 @@
    "last_checked": "2026-12-30 10:19:20",
    "last_seen": "2026-12-30 10:19:20",
    "source_feed": "OpenPhish",
+   "verified": true
+  },
+  {
+   "brand": "Other",
+   "category": "phishing",
+   "corroboration_count": 0,
+   "crypto": false,
+   "dns_reason": "platform_tenant",
+   "evidence_url": "https://ytopenai.eu.org",
+   "first_seen": "2026-12-30 12:10:20",
+   "host": "ytopenai.eu.org",
+   "hosting_platform": "Other",
+   "last_checked": null,
+   "last_seen": "2026-12-30 12:10:20",
+   "source_feed": "phishunt",
    "verified": true
   },
   {
